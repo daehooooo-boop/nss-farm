@@ -40,7 +40,17 @@ export function Footer({ locale = "ko" }: { locale?: Locale }) {
           </ul>
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-paper/15 pt-6 text-[13px] text-paper/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>{t.copyright}</p>
+          <p>
+            <a
+              href={creator.url}
+              target="_blank"
+              rel="noopener"
+              className="underline decoration-paper/40 underline-offset-4 hover:decoration-paper"
+            >
+              {t.copyright}
+              <span className="sr-only"> {t.newTab}</span>
+            </a>
+          </p>
           <p>
             {t.creditBy}{" "}
             <a
